@@ -71,7 +71,7 @@
 
 <header>
   <h1>Privacy Policy</h1>
-  <p class="app">EDR-Logger (GPS) / Effective: August 16, 2026 (last updated: November 17, 2026)</p>
+  <p class="app">EDR-Logger (GPS) / Effective: August 16, 2026 (last updated: December 22, 2026)</p>
 </header>
 
 <div class="lead">
@@ -89,11 +89,12 @@
 <p>Only if you allow it, the app also receives <strong>step-count update notifications from Health</strong>. While you are not moving, iPhone may suspend the app to save battery; these updates are used <strong>only as a signal that you have started walking again, so the app can wake up</strong>. Only step counts are read; no other health data is read, and nothing is written to Health. <strong>The app works without this permission</strong> (it just notices that you started walking a little later).</p>
 <p><strong>About notifications:</strong> Only if you allow it, the app shows <strong>a notification when recording has stopped because the app was closed</strong>. Notifications are created on the device and are never sent anywhere. <strong>The app works without this permission</strong> (you just won't be told that it was closed).</p>
 <p>Only if you also use the developer's companion app “GPEsper” (available in Japan) and turn on instant widget updates there, the app <strong>posts a notification that is not shown on screen and removes it immediately</strong>. It is used only as a signal to refresh GPEsper's widget and contains no location or records. It is never posted if GPEsper is not installed, and you can turn it off in Settings → [Signal the GPEsper Widget].</p>
-<p>The app never collects your name, phone number, email address, contacts, photos, or payment information.</p>
+<p><strong>About photos:</strong> Only if you allow it, the feature that places photos on the map <strong>reads photos in your photo library, with the date, time and location they were taken, on your device</strong> to show them (and to mark days with photos in the calendar). Photos are not saved by the app, are not sent anywhere, and are not included in exports or cloud backups. Photos stored only in iCloud are not downloaded. You can change this permission at any time in the Settings app, and <strong>recording works without it</strong>.</p>
+<p>The app does not collect your name, phone number, email address, contacts, or payment information.</p>
 
 <h2>2. Where the data is stored, and how it is protected</h2>
 <p>All of the above is stored in a database on your device, and <strong>the database is encrypted with AES-256</strong>. The key is kept in the device's keychain and never leaves the device.</p>
-<p>The app has no developer server of any kind. There is no place where your records are collected.</p>
+<p>The app has no developer server. There is no place where your records are collected.</p>
 
 <h2>3. When data leaves the device (always started by you)</h2>
 <p>Records leave the device or are passed to another app only in the following cases, and <strong>only when you take action</strong>:</p>
@@ -106,7 +107,7 @@
 <h2>4. When the app connects to the internet</h2>
 <p>The app itself connects to the internet in only these three cases:</p>
 <ul>
-  <li><strong>Map background</strong>: only when you turn on [Map Background for Tracks] in Settings, to fetch map images from Apple's map service. <strong>Your recorded location history is not included in this connection.</strong></li>
+  <li><strong>Map background</strong>: only when you turn on [Map Background for Tracks] in Settings or [Show Map Background] on the map screen, to fetch map images from Apple's map service. While it is on, <strong>Apple can tell which area of the map you are viewing</strong>. <strong>Your recorded location history is not included in this connection</strong>, and photos placed on the map are not sent.</li>
   <li><strong>Buying or restoring Premium</strong>: the app connects to Apple (App Store). Payment information is handled by Apple and is not passed to the developer.</li>
   <li><strong>Backup to Google Drive (Premium)</strong>: only when you choose Google Drive as the destination and sign in with your Google account.
     <ul>
